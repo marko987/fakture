@@ -1,0 +1,35 @@
+.divi {
+	border-style:solid;
+	border-width:1;
+	border-color:grey;
+	border-radius:10px;
+	-webkit-border-radius: 10px;
+	-moz-border-radius: 10px;
+	box-shadow: 0px 0px 20px #888888;
+	-webkit-transition: box-shadow 0.5s ease;
+    -moz-transition: box-shadow 0.5s ease;
+    -o-transition: box-shadow 0.5s ease;
+    transition: box-shadow 0.5s ease;
+}
+.divi:hover{
+	box-shadow: 0px 0px 40px #888888;
+}
+.titulli{
+	background-color:orange;
+	text-align:center;
+	font-family:verdana;
+	font-weight:bold;
+	font-size:16px;
+	padding: 5;
+	-webkit-border-top-left-radius: 10px;
+	-webkit-border-top-right-radius: 10px;
+	-moz-border-radius-topleft: 10px;
+	-moz-border-radius-topright: 10px;
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
+}
+.kontenti {
+	padding:5 5 5 10px;
+	font-family:verdana;
+	font-size:14px;
+}

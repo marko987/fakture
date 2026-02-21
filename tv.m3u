@@ -1,0 +1,88 @@
+#EXTM3U
+
+#EXTINF:-1,RTS 1 
+http://172.16.102.2:8200/rts1
+#EXTINF:-1,RTS 2
+http://172.16.102.2:8200/rts2
+#EXTINF:-1,RTS 3
+http://172.16.102.2:8200/rts3
+#EXTINF:-1,o2.TV
+http://172.16.102.2:8200/o2tv
+#EXTINF:-1,Prva
+http://172.16.102.2:8200/prva
+#EXTINF:-1, Prva Plus
+http://172.16.101.2:8200/prvaplus
+#EXTINF:-1, Prva World
+http://172.16.101.2:8200/prvaworld
+#EXTINF:-1, Prva Max
+http://172.16.101.2:8200/prvamax
+#EXTINF:-1,Happy
+http://172.16.102.2:8200/happy
+#EXTINF:-1,Pink
+http://172.16.102.2:8200/pink
+#EXTINF:-1,Pink 2
+http://172.16.101.2:8200/pink22
+#EXTINF:-1,Pink 3 Info
+http://172.16.101.2:8200/pink3info
+#EXTINF:-1,N 1
+http://172.16.101.2:8200/n1
+#EXTINF:-1,Grand
+http://172.16.101.2:8200/grand
+#EXTINF:-1,Nova S
+http://172.16.101.2:8200/NovaSHD
+#EXTINF:-1,IDJTV
+http://172.16.101.2:8200/idjtv
+#EXTINF:-1,RTV PULS
+http://172.16.100.2:8200/rtvpulshd
+#EXTINF:-1,HBO
+http://172.16.101.2:8200/hbo
+#EXTINF:-1,HBO 2
+http://172.16.101.2:8200/hbo2
+#EXTINF:-1,HBO 3
+http://172.16.101.2:8200/hbo3hd
+#EXTINF:-1,Cinemax
+http://172.16.101.2:8200/cinemax1
+#EXTINF:-1,Cinemax 2
+http://172.16.101.2:8200/cinemax2
+#EXTINF:-1,CineStar TV
+http://172.16.100.2:8200/cinestartv
+#EXTINF:-1,CineStar TV Fantasy
+http://172.16.100.2:8200/cinestartvfantasy
+#EXTINF:-1,CineStar Action
+http://172.16.100.2:8200/cinestartvaction
+#EXTINF:-1,Fox
+http://172.16.101.2:8200/fox
+#EXTINF:-1,Fox Movies
+http://172.16.101.2:8200/foxmovies
+#EXTINF:-1,Fox Life
+http://172.16.101.2:8200/foxlife
+#EXTINF:-1,Fox Crime
+http://172.16.101.2:8200/foxcrime
+#EXTINF:-1,TV1000
+http://172.16.101.2:8200/tv1000
+#EXTINF:-1,Cinemania
+http://172.16.101.2:8200/cinemania
+#EXTINF:-1,Film Box Extra
+http://172.16.100.2:8200/filmboxextra
+#EXTINF:-1,SK HD
+http://172.16.101.2:8200/SKHD
+#EXTINF:-1,SK 1 HD
+http://172.16.101.2:8200/sk1hd
+#EXTINF:-1,SK 2 HD
+http://172.16.101.2:8200/sk2
+#EXTINF:-1,SK 3 HD
+http://172.16.101.2:8200/SK3HD
+#EXTINF:-1,Arena Sport 1
+http://172.16.100.2:8200/arenasport1
+#EXTINF:-1,Arena Sport 2
+http://172.16.100.2:8200/arenasport2
+#EXTINF:-1,Arena Sport 3
+http://172.16.100.2:8200/arenasport3
+#EXTINF:-1,Arena Sport 4
+http://172.16.100.2:8200/arenasport4
+#EXTINF:-1,Arena Sport 5
+http://172.16.100.2:8200/arenasport5
+#EXTINF:-1,Eurosport 1
+http://172.16.100.2:8200/eurosport
+#EXTINF:-1,Eurosport 2
+http://172.16.100.2:8200/eurosport2
